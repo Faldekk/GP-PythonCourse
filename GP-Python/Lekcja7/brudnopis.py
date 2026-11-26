@@ -33,19 +33,19 @@
 # else:
 #     print("Nie ma siedem")
 
-# zdanie = "W co zagrać"
-# # char -> jedna literka  |||   char = 'a' 
-# # zdanie_lista = ["W","o","j","a","n","k","i"]
-# lista = []
-# lista_samoglosek = ['a','i','o','e','u']
-# zdanie = zdanie.lower()
-# liczba_samogłosek = 0 # samogłoski: a,i,o,e,u
-# for literka in zdanie:
-#     lista.append(literka)
-#     for samogloska in lista_samoglosek:
-#         if literka == samogloska:
-#             liczba_samogłosek+=1
-#     print(lista)
+zdanie = "Wojanki"
+# char -> jedna literka  |||   char = 'a' 
+# zdanie_lista = ["W","o","j","a","n","k","i"]
+lista = []
+lista_samoglosek = ['a','i','o','e','u']
+zdanie = zdanie.lower()
+liczba_samogłosek = 0 # samogłoski: a,i,o,e,u
+for literka in zdanie:
+    lista.append(literka)
+    for samogloska in lista_samoglosek:
+        if literka == samogloska:
+            liczba_samogłosek+=1
+    print(lista)
 
 
 # zdanie = "Harry Potter to fajna seria filmów"
