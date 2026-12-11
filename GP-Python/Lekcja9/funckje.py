@@ -1,55 +1,51 @@
-def przepis_na_kanapke():
-    print("Posmaruj chleb masłem")
-    print("Połoz szynke")
-    print("Połóż ogórka")
+def Przepis():
+    print("Połóż chleb")
+    print("przekrój chleb")
+    print("Zjedz chleb")
 
-przepis_na_kanapke()
-
-
-# tworzymy funkcję która wypisuję x razy jakieś zdanie
-def powtorz(ile_razy):
-    for i in range(ile_razy):
-        print(f"{i+1}. Zdanie ")
-
-powtorz(3)
-
-import random
-
-def zlicz(lista, x):
-    ile = 0
-    for i in lista:
-        if i == x:
-            ile+=1
-    return ile
-
-lista = []
-for i in range(20):
-    lista.append(random.randint(1,10))
-print(lista)
-print(zlicz(lista, 6))
-
-def bohater(sila, skok = 10, kondycja = 50):
-    print(f"Siła: {sila}")
-    print(f"Skok: {skok}")
-    print(f"Kondycja: {kondycja}")
-    return sila + skok + kondycja
-
-bohater(50,100,100)
+Przepis()
 
 
-def kwadrat(liczba):
-    return liczba ** 2
 
-zmienna = kwadrat(5)
+def CS_overall(acc: float, kda :float, uu : float, hsr: float):
+    return (acc + kda + uu + hsr) * 25
 
-def suma_kwadratów(a, b):
-    return kwadrat(a) + kwadrat(b)
 
-print(suma_kwadratów(3,4))
+
+gracz1 = CS_overall(0.6,1.1,0.01,0.50)
+print(gracz1)
+import math
+
+def obliczpotege(n, pot):
+    return math.pow(n,pot)
+
+
+print(obliczpotege(2,3))
+x = obliczpotege(2,3)
+
+print(x)
+
+def czywiekszeniz20(n):
+    if(n>20):
+        return n > 20 
+
+# parametr
+def DogPetting(liczba_pogłaskań: int, rasa_psa: str, ilość_łap = 4):
+    if czywiekszeniz20(liczba_pogłaskań):
+
+
+                        print(f"Głaskałem dzisiaj mojego psa {rasa_psa} {liczba_pogłaskań} razy i bardzo go kocham. Ma {ilość_łap} łapy")
+    else:
+        print("idź pogłaskaj psa")
+
+DogPetting(100,"Golden Retriever",3)
+DogPetting(27, "Border Collie")
+DogPetting(20, "Owczarek Niemiecki")
+
 
 def silnia(n):
-    if n == 0 or n ==1:
+    if n == 0 or n == 1:
         return 1
     return n * silnia(n-1)
 
-print(f"Wynik: {silnia(5)}") # 120
+print(silnia(5))

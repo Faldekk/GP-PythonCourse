@@ -26,14 +26,21 @@ def poka_punkty():
         print(f'{i+1}.{nazwy_pkt[i]}\t{punkty[i]}')
     print('____________________')
 
-def wstaw_punkty():
-	pole = int(input('Gdzie chcesz wstawić punkty (podaj numer rubryki): '))
-	if punkty[pole-1] == '':
-		punkty[pole-1] = 12
-	else:
-		print('Wybrałeś pole, w którym już wstawiłeś punkty')
-		wstaw_punkty()
+def wstaw_liczbe(liczba):
+    liczba_pkt = 0
+    for kosc in kosci:
+        if kosc == liczba:
+            liczba_pkt += kosc
+    punkty[liczba-1] = liczba_pkt
 
+def wstaw_pkt():
+    pole = int(input('Gdzie chcesz wstawić punkty (podaj numer rubryki): '))
+    if punkty[pole-1] == '':
+        if 1 <= pole <= 6:
+            wstaw_liczbe(pole)
+    else:
+        print('Wybrałeś pole, w którym już wstawiłeś punkty')
+        wstaw_pkt()
                 
 for tura in range(len(punkty)):
     rzut_koscmi("12345")
@@ -48,7 +55,7 @@ for tura in range(len(punkty)):
         else:
             break
     poka_punkty()
-    wstaw_pkt(kosci)
+    wstaw_pkt()
     poka_punkty()
 print(f"Twój wynik to: {sum(punkty)}")
 
